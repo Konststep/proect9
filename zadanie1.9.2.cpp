@@ -7,7 +7,7 @@ int foo(int* c, int* d)
 	*c = *c + *d;
 	*d = *c - *d;
 	*c = *c - *d;
-	return *c, *d;
+	return (*c, *d);
 }
 
 int main()
